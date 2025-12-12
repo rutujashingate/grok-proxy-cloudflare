@@ -1,0 +1,8 @@
+name = "grok-proxy"
+main = "src/worker.ts"
+compatibility_date = "2024-12-11"
+workers_dev = true
+
+# Default Groq model; override per environment if needed.
+[vars]
+MODEL = "llama-3.3-70b-versatile"
